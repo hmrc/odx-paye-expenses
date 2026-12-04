@@ -1,0 +1,64 @@
+import { cleanup, render, renderHook } from '@testing-library/react';
+import { I18nextProvider, useTranslation } from 'react-i18next';
+import { act } from 'react';
+import Accessibility from '.';
+import useHMRCExternalLinks from '../../../components/helpers/hooks/HMRCExternalLinks';
+import { mockGetSdkConfigWithBasepath } from '../../../../tests/mocks/getSdkConfigMock';
+import React from 'react';
+
+jest.mock('@pega/auth/lib/sdk-auth-manager', () => ({
+  getSdkConfig: jest.fn()
+}));
+
+describe('should render component Accessibility for registration.', () => {
+  let t;
+  afterEach(cleanup);
+
+  beforeEach(async () => {
+    mockGetSdkConfigWithBasepath();
+    t = renderHook(() => useTranslation());
+    const { result } = renderHook(() => useHMRCExternalLinks());
+
+    await React.act(async () => {
+      t.result.current.i18n.changeLanguage('en');
+      result.current.referrerURL = 'https://www.staging.tax.service.gov.uk/';
+      result.current.hmrcURL = 'https://www.staging.tax.service.gov.uk/';
+      result.current.hmrcUrlMigrated = 'https://test-www.tax.service.gov.uk/';
+    });
+  });
+
+  it('should render Accessibility for registration content in English.', async () => {
+    let asFragment;
+
+    await React.act(async () => {
+      const component = render(
+        <I18nextProvider i18n={t.result.current.i18n}>
+          <Accessibility />
+        </I18nextProvider>
+      );
+      asFragment = component.asFragment;
+    });
+
+    expect(asFragment()).toMatchSnapshot();
+  });
+
+  it('should render Accessibility for registration content in Welsh.', async () => {
+    let asFragment;
+
+    await React.act(async () => {
+      await t.result.current.i18n.changeLanguage('cy');
+    })
+
+    await React.act(async () => {
+
+      const component = render(
+        <I18nextProvider i18n={t.result.current.i18n}>
+          <Accessibility />
+        </I18nextProvider>
+      );
+      asFragment = component.asFragment;
+    });
+
+    expect(asFragment()).toMatchSnapshot();
+  });
+});

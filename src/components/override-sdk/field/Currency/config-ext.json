@@ -1,0 +1,59 @@
+{
+  "name": "Currency",
+  "label": "Currency",
+  "description": "Currency",
+  "type": "Field",
+  "subtype": "Decimal-Currency",
+  "componentKey": "Currency",
+  "properties": [
+    {
+      "name": "expectedLength",
+      "label": "Expected Length",
+      "format": "TEXT",
+      "required": false
+    },
+    {
+      "name": "cyLabel",
+      "label": "Field label (Second Language)",
+      "format": "TEXT",
+      "required": false
+    },
+    {
+      "name": "cyHelperText",
+      "label": "Helper Text (Second Language)",
+      "format": "TEXT",
+      "required": false
+    },
+    {
+      "name": "additionalHelperText",
+      "label": "Additional Helper Text",
+      "format": "TEXT",
+      "required": false
+    },
+    {
+      "name": "cyAdditionalHelperText",
+      "label": "Additional Helper Text (Second Language)",
+      "format": "TEXT",
+      "required": false
+    },
+    {
+      "name": "ShowChangeLink",
+      "label": "Show change link",
+      "format": "BOOLEAN"
+    },
+    {
+      "format": "TEXT",
+      "name": "stepId",
+      "label": "stepId for Changelink",
+      "required": false,
+      "visibility": "$this.ShowChangeLink"
+    },
+    {
+      "format": "TEXT",
+      "name": "hiddenText",
+      "label": "hidden text for Changelink",
+      "required": false,
+      "visibility": "$this.ShowChangeLink"
+    }
+  ]
+}

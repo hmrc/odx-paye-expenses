@@ -1,0 +1,24 @@
+[
+  {
+    "Name": "PEGAODXEI",
+    "Purpose": "COOKIE_PEGAODXEI_DESCRIPTION",
+    "Expires": "TEN_YEARS"
+  },
+  {
+    "Name": "PEGAODXDI",
+    "Purpose": "COOKIE_PEGAODXDI_DESCRIPTION",
+    "Expires": "TEN_YEARS"
+  },
+  {
+    "Name": "PEGA-SESSION-COOKIE",
+    "Purpose": "PEGA_SESSION_COOKIE_DESCRIPTION",
+    "Expires": "ONE_HOUR"
+  },
+  {
+    "Name": "PEGA-SESSION-COOKIE-CORS",
+    "Purpose": "PEGA_SESSION_COOKIE_CORS_DESCRIPTION",
+    "Expires": "ONE_HOUR"
+  },
+  { "Name": "JSESSIONID", "Purpose": "COOKIE_JSESSIONID_DESCRIPTION", "Expires": "SESSION" },
+  { "Name": "AKA_A2", "Purpose": "COOKIE_AKA_A2_DESCRIPTION", "Expires": "ONE_HOUR" }
+]
