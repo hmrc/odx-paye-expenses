@@ -1,0 +1,135 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`DeleteClaim - Snapshots and axe tests Snapshot 1`] = `
+<div>
+  <main
+    class="govuk-main-wrapper"
+    id="main-content"
+  >
+    <div
+      class="govuk-grid-row"
+    >
+      <div
+        class="govuk-grid-column-two-thirds"
+      >
+        <div
+          class="govuk-!-margin-bottom-6"
+        >
+          <a
+            class="govuk-back-link"
+            href="#"
+          >
+            Back
+          </a>
+        </div>
+        <div
+          class="govuk-form-group"
+        >
+          <fieldset
+            class="govuk-fieldset"
+          >
+            <legend
+              class="govuk-fieldset__legend govuk-fieldset__legend--l"
+            >
+              <h1
+                class="govuk-fieldset__heading"
+              >
+                Are you sure you want to delete your claim?
+              </h1>
+            </legend>
+            <div
+              class="govuk-radios"
+              data-module="govuk-radios"
+            >
+              <div
+                class="govuk-radios__item"
+              >
+                <input
+                  class="govuk-radios__input"
+                  id="deleteClaim"
+                  name="deleteClaim"
+                  type="radio"
+                  value="yes"
+                />
+                <label
+                  class="govuk-label govuk-radios__label"
+                  for="deleteClaim"
+                >
+                  Yes
+                </label>
+              </div>
+              <div
+                class="govuk-radios__item"
+              >
+                <input
+                  class="govuk-radios__input"
+                  id="deleteClaim-2"
+                  name="deleteClaim"
+                  type="radio"
+                  value="no"
+                />
+                <label
+                  class="govuk-label govuk-radios__label"
+                  for="deleteClaim-2"
+                >
+                  No
+                </label>
+              </div>
+            </div>
+          </fieldset>
+        </div>
+        <button
+          class="govuk-button"
+          data-module="govuk-button"
+          type="submit"
+        >
+          Save and continue
+           
+        </button>
+        <hr
+          aria-hidden="true"
+          class="govuk-section-break govuk-section-break--l govuk-section-break--visible"
+          data-testid="gethelp-hr-element"
+          role="presentation"
+        />
+        <h2
+          class="govuk-heading-m"
+        >
+          Get help
+        </h2>
+        <div
+          class="govuk-body"
+        >
+          <a
+            class="govuk-link"
+            data-tracking-target="Contact the Income Tax helpline <Are you sure you want to delete your claim?> <https://www.gov.uk/government/organisations/hm-revenue-customs/contact/income-tax-enquiries-for-individuals-pensioners-and-employees>"
+            data-tracking-type="Outbound"
+            href="https://www.gov.uk/government/organisations/hm-revenue-customs/contact/income-tax-enquiries-for-individuals-pensioners-and-employees"
+            rel="noreferrer noopener"
+            target="_blank"
+          >
+            CONTACT_THE_INCOME_TAX_HELPLINE
+          </a>
+          TO_GET_HELP_WITH_CLAIM
+        </div>
+        <p
+          class="govuk-body"
+        >
+          <a
+            class="govuk-link"
+            data-tracking-target="Page not working properly <Are you sure you want to delete your claim?> </contact/report-technical-problem?service=paye-expenses&referrerUrl=http://localhost:3502/>"
+            data-tracking-type="Outbound"
+            href="http://localhost:3502/hmrccontact/report-technical-problem?service=paye-expenses&referrerUrl=http://localhost:3502/"
+            rel="noreferrer noopener"
+            target="_blank"
+          >
+            PAGE_NOT_WORKING_PROPERLY
+             
+            OPENS_IN_NEW_TAB
+          </a>
+        </p>
+      </div>
+    </div>
+  </main>
+</div>
+`;
