@@ -1,0 +1,74 @@
+@import 'hmrc-gds-react-components/styles.css';
+
+.app-claimslist-tag {
+  @media (min-width: 40.0625em) {
+    float: right;
+  }
+}
+
+.app-claimslist .govuk-summary-list__row:last-child {
+  border-bottom: 0;
+}
+
+.signout-modal {
+  position: absolute;
+  top: 10%;
+  left: 88%;
+}
+
+.display-inline-block {
+  display: inline-block;
+}
+
+/* Used to improve visual display of CYA pages after BUG-7232 changes. May be removed after CYA page rework */
+#Assignment
+  .govuk-summary-list:not(.govuk-summary-list:has(+ :not(.govuk-summary-list))):not(:last-of-type) {
+  margin-bottom: 0px;
+}
+.govuk-font-global {
+  font-family: 'GDS Transport', arial, sans-serif;
+}
+
+span.govuk-body.govuk-\!-font-weight-bold.read-only:last-of-type {
+  padding-bottom: 10px;
+  display: inline-block;
+}
+
+.sectionDivStyle .content {
+  align-items: flex-start;
+}
+
+div.MuiGrid-root.MuiGrid-item .govuk-summary-list:last-of-type ~ br {
+  display: none;
+}
+
+.inline-block-warning {
+  display: inline-block;
+}
+.hide-pg-conf > .govuk-summary-list__row {
+  display: none;
+}
+
+.visibility-hidden {
+  visibility: hidden;
+}
+
+.font-weight-normal {
+  font-weight: normal;
+}
+
+.language-navigation {
+  margin-left: auto;
+  font-size:16px;
+}
+
+.govuk-logo-dot {
+  fill: #00ffe0;
+}
+:focus .govuk-logo-dot {
+  fill: #00ffe0;
+}
+
+.govuk-table__wrapper {
+  overflow-x: auto;
+}

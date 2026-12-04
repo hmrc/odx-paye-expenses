@@ -1,0 +1,31 @@
+{
+    "label": "SimpleTable",
+    "componentKey": "SimpleTable",
+    "name": "SimpleTable",
+    "description": "Datatype List Template",
+    "type": "Template",
+    "subtype": "DATAVIEW",
+    "properties": [
+        {
+            "format": "BOOLEAN",
+            "name": "ShowRecordLabels",
+            "label": "Show record labels",
+            "defaultValue": true
+        },
+        {
+            "format": "BOOLEAN",
+            "name": "IsSummaryList",
+            "label": "Display as Summary List"
+        },
+        {
+            "format": "SELECT",
+            "name": "presentation",
+            "label": "Present as",
+            "defaultValue": "standard",
+            "source": [
+                 { "key": "standard", "value": "standard" },
+                 { "key": "summaryList", "value": "summaryList" }
+                ]
+        }
+    ]
+}

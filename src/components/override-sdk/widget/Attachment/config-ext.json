@@ -1,0 +1,35 @@
+{
+  "name": "Attachment",
+  "label": "Attachment",
+  "description": "Attachment",
+  "type": "Field",
+  "subtype": "DATA_CAPTURE",
+  "componentKey": "Attachment",
+  "icon": "",
+  "properties": [
+    {
+      "name": "readOnly",
+      "label": "Edit mode",
+      "format": "READONLY"
+    },
+    {
+      "name": "ShowChangeLink",
+      "label": "Show change link",
+      "format": "BOOLEAN"
+    },
+    {
+      "format": "TEXT",
+      "name": "stepId",
+      "label": "stepId for Changelink",
+      "required": false,
+      "visibility": "$this.ShowChangeLink"
+    },
+    {
+      "format": "TEXT",
+      "name": "hiddenText",
+      "label": "hidden text for Changelink",
+      "required": false,
+      "visibility": "$this.ShowChangeLink"
+    }
+  ]
+}

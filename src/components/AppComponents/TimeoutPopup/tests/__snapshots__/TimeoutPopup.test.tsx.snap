@@ -1,0 +1,17 @@
+// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+
+exports[`TimeoutPopup Snapshot and Accessibility matches Snapshot 1`] = `
+<DocumentFragment>
+  <div
+    data-testid="timeout-pattern"
+  >
+    <button
+      data-testid="focusable"
+      type="button"
+    >
+      Focusable
+    </button>
+    {"isOpen":true,"content":{"title":"YOURE_ABOUT_TO_BE_SIGNED_OUT","message":"FOR_YOUR_SECURITY_WE_WILL_SIGN_YOU_OUT","buttonLabel":"STAY_SIGNED_IN","linkLabel":"SIGN_OUT"},"units":{"minute":"MINUTE","minutes":"MINUTES","second":"SECOND","seconds":"SECONDS"}}
+  </div>
+</DocumentFragment>
+`;
